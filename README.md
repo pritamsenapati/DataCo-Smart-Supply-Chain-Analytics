@@ -426,7 +426,7 @@ The emphasis throughout is on practical business decision support — identifyin
 
 ## 👨‍💻 About Me
 
-**Hariom Dubey**
+**Pritam Senapati**
 
 Aspiring **Data Analyst** passionate about transforming data into meaningful business insights.
 
@@ -446,7 +446,7 @@ Aspiring **Data Analyst** passionate about transforming data into meaningful bus
 
 | Platform | Link |
 |----------|------|
-| 📧 Email | <mailto:hariomkumard8@gmail.com> |
-| 💼 LinkedIn | [linkedin.com/in/itzhariomdubey](https://www.linkedin.com/in/itzhariomdubey) |
-| 💻 GitHub | [github.com/Hariomdubey01](https://github.com/Hariomdubey01) |
+| 📧 Email | <pritamsenapati2004@gmail.com> |
+| 💼 LinkedIn | [https://www.linkedin.com/in/pritam-senapati-19495a347/](https://www.linkedin.com/in/pritam-senapati-19495a347/) |
+| 💻 GitHub | [https://github.com/pritamsenapati](https://github.com/pritamsenapati) |
 ---
